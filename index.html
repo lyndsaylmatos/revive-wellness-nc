@@ -86,72 +86,44 @@
 
     /* NAVIGATION */
 
-    .navbar {
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-        background: rgba(255,255,255,.97);
-        border-bottom: 1px solid var(--border);
-        backdrop-filter: blur(10px);
-    }
+    <nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo" aria-label="Revive Wellness NC Home">
+            <img src="images/Revive New Logo no circle.jpeg"
+                 alt="Revive Wellness NC"
+                 class="logo-img"
+                 width="1920"
+                 height="1146">
+        </a>
 
-    .nav-container {
-        width: min(1280px, calc(100% - 40px));
-        min-height: 82px;
-        margin: auto;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-    }
+        <button class="nav-toggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-    .logo-img {
-        width: 145px;
-        height: auto;
-    }
-
-    .nav-menu {
-        display: flex;
-        align-items: center;
-        gap: 25px;
-        list-style: none;
-    }
-
-    .nav-menu a {
-        font-size: 12px;
-        font-weight: 600;
-        color: #444;
-    }
-
-    .nav-menu a:hover,
-    .nav-menu a.active {
-        color: var(--accent-dark);
-    }
-
-    .btn-nav {
-        background: var(--charcoal);
-        color: white !important;
-        padding: 12px 21px;
-        border-radius: 30px;
-    }
-
-    .btn-nav:hover {
-        background: var(--accent-dark);
-    }
-
-    .nav-toggle {
-        display: none;
-        background: none;
-        border: none;
-        cursor: pointer;
-    }
-
-    .nav-toggle span {
-        display: block;
-        width: 25px;
-        height: 2px;
-        background: var(--charcoal);
-        margin: 5px 0;
-    }
+        <ul class="nav-menu" id="primary-navigation">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="direct-primary-care.html">Direct Primary Care</a></li>
+            <li><a href="weight-loss.html">Weight Loss</a></li>
+            <li><a href="iv-therapy.html">IV Therapy</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+                <a href="https://revivewellnessnc.hint.com/login/request"
+                   class="patient-portal-btn"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Patient Portal
+                </a>
+            </li>
+        </ul>
+    </div>
+</nav>
 
     /* BUTTONS */
 
